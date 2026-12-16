@@ -1,0 +1,8 @@
+# Roblox Studio lock and temp files
+*.rbxl.lock
+*.rbxlx.lock
+# OS junk
+.DS_Store
+Thumbs.db
+# Rojo build output
+*.rbxm.tmp
