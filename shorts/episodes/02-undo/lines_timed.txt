@@ -1,0 +1,12 @@
+Spilled juice? Undo.|0.25
+Failed a quiz? Undo.|0.3
+I can undo one thing every day. Just one.|0.2
+So I started saving it. Just in case.|0.2
+For 364 days, nothing happened.|0.35
+Then my little sister Mia froze on stage at the talent show.|0.2
+Everyone laughed. She ran off crying.|0.5
+So I used it.|0.5
+Same stage. Same song. But this time, I was in the front row, singing along, so she'd hear a voice she knew.|0.2
+She didn't freeze. She won.|0.7
+That night, she whispered, "Thanks for using yours."|0.6
+I never told her I had one.|1.3

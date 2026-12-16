@@ -1,0 +1,13 @@
+My dad's battery has been at one percent for three years.|0.35
+Everyone has one. Only I can see them.|0.2
+Green means happy. Red means you're running on empty.|0.3
+So I made a plan. I was going to charge him.|0.15
+Breakfast in bed. Plus five.|0.15
+Doing my chores before he asked. Plus ten.|0.15
+Watching his boring golf show with him. Plus twenty.|0.2
+By Friday, he hit one hundred percent.|0.9
+But I never checked mine.|0.45
+Every percent I gave him, I lost.|0.6
+Then Dad looked at me, and for the first time, he could see it too.|0.3
+He didn't say a word. He just sat down next to me.|0.8
+The next morning, I saw a man with no battery at all.|1.4

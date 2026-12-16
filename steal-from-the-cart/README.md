@@ -1,7 +1,6 @@
 # Steal From the Cart
 
-Cart driving, 6 plots, 16 store floors.
-
 **Status:** paused
 
-Design notes and scripts will be added here when work on this game resumes.
+- Player cart with driving, 6 plots at the top, 16 store floors
+- Restarted as a brand new game (old greybox dropped), with Claude writing the scripts step by step

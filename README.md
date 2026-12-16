@@ -12,6 +12,11 @@ Home base for all of my Roblox games: code, design notes, and plans.
 | Lasso a Tornado! | Idea / planning | [lasso-a-tornado](lasso-a-tornado/) |
 | Steal From the Cart | Paused | [steal-from-the-cart](steal-from-the-cart/) |
 | Throw a Key | Paused | [throw-a-key](throw-a-key/) |
+| Steam game | Idea | [steam-game](steam-game/) |
+
+## Shorts
+
+Animated TikToks / YouTube Shorts, made with code: [shorts](shorts/) (episodes, the blocky character kit, the coded-3D pet home style).
 
 ## The team
 
