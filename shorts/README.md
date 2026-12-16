@@ -7,9 +7,10 @@ Two styles so far.
 
 | # | Title | Style | Length | Result |
 |---|---|---|---|---|
-| 1 | He Could See Everyone's Battery | Blocky story | 0:36 | **Best so far: 2.1k views** |
+| 1 | He Could See Everyone's Battery | Blocky story | 0:36 | **Best so far: 5.4k views** |
 | 2 | The Kid Who Could Undo One Thing A Day | Blocky story | 0:31 | posted |
 | 3 | Every Lie Makes You Shorter | Blocky story | 1:00 | delivered (has the old hand flicker; fixed in the kit since) |
+| 4 | He Could See How Many Times People Thought About Him | Blocky story | 1:04 | made Dec 16 |
 | - | The Perfect Home for a Hermit Crab | Coded 3D pet home | 1:50 | test of the new style |
 
 ## Rules (from what we've learned)
